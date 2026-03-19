@@ -1,0 +1,5 @@
+{
+  "name": "Markdown & Mermaid Editor",
+  "description": "A split-screen Markdown editor with real-time preview, Mermaid diagram support, and PDF export.",
+  "requestFramePermissions": []
+}
